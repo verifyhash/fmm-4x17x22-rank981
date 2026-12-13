@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-13T09:53:13Z",
+  "status": "strictly_improved",
+  "prior_art_best_found": "README cites the avivorly/matmul-explicit-schemes catalogue entry <4,17,22> = 983 (r13/4x17x22-r983.json) and the Sedoglavic catalogue at fmm.univ-lille.fr, which lists 998. My searches (Lille catalogue, Perminov 2026 arXiv:2603.02398 and 2606.02480, Kauers et al. flip-graph papers, general web) found no published bilinear value ≤ 981 for <4,17,22>.",
+  "sources_checked": [
+    "https://fmm.univ-lille.fr/2x9x11.html (lists <2,9,11:154>, Hopcroft-Kerr)",
+    "https://fmm.univ-lille.fr/2x8x11.html (lists <2,8,11:138>)",
+    "https://fmm.univ-lille.fr/4x18x22.html (neighbouring format, 1059)",
+    "https://arxiv.org/abs/2603.02398 (Perminov 2026, open-source flip-graph framework, 79 improved formats)",
+    "https://arxiv.org/html/2606.02480 (Perminov 2026, meta flip graph + serendipitous product, 207 improved formats)",
+    "https://arxiv.org/abs/2510.19787 (Kauers-Wood meta flip graph)",
+    "https://arxiv.org/pdf/2212.01175 (Kauers-Moosbauer flip graphs)",
+    "https://www.alphaxiv.org/abs/2606.13408 (explicit-scheme catalogue paper)",
+    "https://github.com/avivorly/matmul-explicit-schemes (cited in README; not surfaced by search)",
+    "https://github.com/solven-eu/matmulcatalog (cited in README)"
+  ]
+}
